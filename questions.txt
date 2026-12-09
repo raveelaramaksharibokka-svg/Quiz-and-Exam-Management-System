@@ -1,0 +1,10 @@
+Annotation implemented in java?|@|#|>|?|A
+what is class used to read Input in java?|class|new|System.in|Scanner|D
+What is the Entry Point in java?|main|return|public|static|A
+what is a class in java?|object|Instance of variables|Instance of class|All of the above|C
+What is the keyword used to Return type in java?|Return|return|REturn|NONE|B
+N%2 return?|1|10|0|NONE|C
+Which keyword inherit a Class in java?|new|to|class|extends|D
+Java Introduced by?|Jemms|James Gosling|Dennies richart|Jacobian|B
+Java original name?|Oak|java|super|coffee|A
+Default value of boolean variable?|false|true|True|All of the above|A

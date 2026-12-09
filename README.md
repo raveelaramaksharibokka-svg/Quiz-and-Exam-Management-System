@@ -43,7 +43,7 @@ Team Leader
 
 1. Bokka Raveela Ramakshari
 
-Computer Science Engineering Student
+  Computer Science Engineering Student
 
 GitHub: https://github.com/raveelaramaksharibokka-svg/Quiz-and-Exam-Management-System
 
